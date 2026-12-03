@@ -288,6 +288,15 @@ body{background:var(--page-bg);}
 .pager a small{font-size:12px;font-weight:500;color:var(--ink-muted);}
 .pager span{flex:1;}
 @media print{ .side .back,.side .serlab,.side nav.series,.pager{display:none;} }
+
+/* ---------- Maps ---------- */
+.maps{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:20px;align-items:start;}
+.maps .mapbox .pt{font-size:12px;font-weight:600;color:var(--ink-muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;}
+.maps svg text{font-family:'Outfit',system-ui,sans-serif;}
+.maps + .key{margin:16px 0 0;}
+.key i.ring{background:transparent !important;box-shadow:inset 0 0 0 2px var(--s3);border-radius:9999px;}
+.key i.dot{border-radius:9999px;}
+@media (max-width:900px){.maps{grid-template-columns:minmax(0,1fr);} .maps .mapbox{max-width:420px;}}
 </style></head><body>
 <div class="g" data-theme="system"><div class="shell">
 <aside class="side">
@@ -310,6 +319,7 @@ body{background:var(--page-bg);}
 <a href="/reports/sales-contact-rate"><span class="ix">3</span>Contact Rate</a>
 <a href="/reports/sales-zip-codes"><span class="ix">4</span>ZIP Codes</a>
 <a href="/reports/sales-cook-county"><span class="ix">5</span>Cook County</a>
+<a href="/reports/sales-geography"><span class="ix">6</span>Geographic Review</a>
 </nav>
 <div class="foot">GOAL Performance Marketing<br>All conversion metrics calculated based on Leads, not Clicks.<br><br>Source: Lead Manager web lead lists, received Nov 23, 2026.</div>
 </aside>
