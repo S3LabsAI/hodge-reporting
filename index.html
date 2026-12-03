@@ -59,6 +59,18 @@ h1{font-size:clamp(32px,5vw,48px);font-weight:800;color:var(--ink);letter-spacin
 .sec{margin-top:56px;font-size:16px;font-weight:700;letter-spacing:.1em;color:var(--ink);text-transform:uppercase;color:var(--ink-muted);display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;padding-bottom:12px;border-bottom:1px solid var(--border-subtle);}
 .sec span{font-size:15px;color:var(--ink-muted);font-weight:400;letter-spacing:0;text-transform:none;}
 .sec + .grid{margin-top:20px;}
+.quick{margin-top:36px;display:flex;flex-direction:column;gap:14px;padding:18px 20px;background:var(--surface);border:1px solid var(--border-subtle);border-radius:16px;}
+.qrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;}
+.qsec{flex:0 0 190px;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-muted);text-decoration:none;}
+.qsec:hover{color:var(--brand-text);}
+.qlinks{flex:1 1 320px;display:flex;flex-wrap:wrap;gap:8px;}
+.qlinks a{font-size:14px;font-weight:600;color:var(--brand-text);text-decoration:none;background:var(--brand-tint);border:1px solid var(--brand-border);border-radius:9999px;padding:5px 12px;}
+.qlinks a:hover{background:var(--brand-tint-strong,var(--brand-tint));border-color:var(--brand-text);}
+.quick a:focus-visible{outline:2px solid var(--brand-text);outline-offset:2px;}
+.sec{scroll-margin-top:24px;}
+.quick + .sec{margin-top:40px;}
+@media (max-width:640px){.qsec{flex-basis:100%;}}
+@media print{.quick{display:none;}}
 .card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border-subtle);border-radius:16px;padding:24px;
   text-decoration:none;color:inherit;box-shadow:var(--shadow-card);transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease;}
 .card:hover{transform:translateY(-2px);border-color:var(--brand-border);box-shadow:var(--shadow-hover);}
@@ -107,7 +119,12 @@ footer{margin-top:48px;font-size:13px;color:var(--ink-muted);}
     </div>
   </header>
 
-  <div class="sec">Campaign Reports</div>
+  <nav class="quick" aria-label="Quick links">
+    <div class="qrow"><a class="qsec" href="#campaign-reports">Campaign Reports</a><div class="qlinks"><a href="/reports/marketplace">Marketplace Performance</a><a href="/reports/quote-bind">Quote and Bind Analysis</a><a href="/reports/action-plan">Action Plan</a><a href="/reports/deep-dive">Performance Breakdown</a><a href="/reports/inbound-calls">Inbound Call Report</a></div></div>
+    <div class="qrow"><a class="qsec" href="#sales-data-review">Sales Data Review</a><div class="qlinks"><a href="/reports/sales-close-rate">Close Rate by Month</a><a href="/reports/sales-benchmark">GOAL Benchmark Period</a><a href="/reports/sales-contact-rate">Contact Rate by Month</a><a href="/reports/sales-zip-codes">ZIP Code Results</a><a href="/reports/sales-cook-county">Cook County and County Results</a><a href="/reports/sales-geography">Geographic Review</a></div></div>
+  </nav>
+
+  <div class="sec" id="campaign-reports">Campaign Reports</div>
   <section class="grid" aria-label="Reports">
     <a class="card feature" href="/reports/marketplace">
       <span class="tag">Home Marketplace</span>
@@ -173,7 +190,7 @@ footer{margin-top:48px;font-size:13px;color:var(--ink-muted);}
     </a>
   </section>
 
-  <div class="sec">Sales Data Review<span>Lead and quote data received Nov 23, 2026</span></div>
+  <div class="sec" id="sales-data-review">Sales Data Review<span>Lead and quote data received Nov 23, 2026</span></div>
   <section class="grid" aria-label="Sales data review">
     <a class="card feature" href="/reports/sales-close-rate">
       <span class="tag">Sales Data · 1 of 6</span>
