@@ -100,6 +100,14 @@ footer{margin-top:48px;font-size:13px;color:var(--ink-muted);}
 @media (max-width:900px){ .grid{grid-template-columns:1fr 1fr;} .card.feature .stats{grid-template-columns:repeat(2,1fr);} }
 @media (max-width:620px){ .wrap{padding:40px 16px 48px;} .grid{grid-template-columns:1fr;} }
 @media (prefers-reduced-motion:reduce){ .card,.open span{transition:none;} .card:hover{transform:none;} }
+.backhome{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;line-height:16px;color:var(--brand-text);text-decoration:none;padding:7px 14px 7px 11px;border:1px solid var(--brand-border);border-radius:9999px;background:var(--brand-tint);margin-bottom:28px;}
+.backhome:hover{border-color:var(--brand-text);}
+.backhome svg{width:14px;height:14px;}
+.cat h2{font-size:28px;}
+.cat .count{margin-top:18px;font-size:14px;font-weight:600;color:var(--ink-soft);}
+.cat .open{margin-top:22px;}
+.wrap > header + .sec{margin-top:40px;}
+@media print{.backhome{display:none;}}
 </style>
 </head>
 <body>
@@ -117,153 +125,21 @@ footer{margin-top:48px;font-size:13px;color:var(--ink-muted);}
     </div>
   </header>
 
-  <nav class="quick" aria-label="Quick links">
-    <span class="qlab">Jump to</span>
-    <div class="qlinks"><a href="#campaign-reports">Campaign Reports</a><a href="#sales-data-review">Sales Data Review</a></div>
-  </nav>
-
-  <div class="sec" id="campaign-reports">Campaign Reports</div>
-  <section class="grid" aria-label="Reports">
-    <a class="card feature" href="/reports/marketplace">
-      <span class="tag">Home Marketplace</span>
-      <h2>Marketplace Performance</h2>
-      <span class="sub">Home · Illinois · Last 60 days to Nov 20, 2026</span>
-      <div class="stats">
-        <div class="stat"><span class="num">386</span><span class="lbl">Leads</span></div>
-        <div class="stat"><span class="num">18%</span><span class="lbl">Contact rate</span></div>
-        <div class="stat"><span class="num">3</span><span class="lbl">Policies bound</span></div>
-        <div class="stat"><span class="num">$936</span><span class="lbl">CPA</span></div>
-      </div>
-      <span class="open">Open report <span>&rarr;</span></span>
+  <section class="grid" aria-label="Report categories">
+    <a class="card cat" href="/campaign-reports">
+      <span class="tag">Campaign Reports</span>
+      <h2>Campaign Reports</h2>
+      <span class="sub">Home Marketplace performance, quote and bind, action plan, and inbound calls</span>
+      <span class="count">5 reports</span>
+      <span class="open">Open reports <span>&rarr;</span></span>
     </a>
 
-    <a class="card" href="/reports/quote-bind">
-      <span class="tag">Quote &amp; Bind</span>
-      <h2>Quote and Bind Analysis</h2>
-      <span class="sub">Home Marketplace · Last 60 days to Nov 20, 2026</span>
-      <div class="stats">
-        <div class="stat"><span class="num">18%</span><span class="lbl">Contact rate</span></div>
-        <div class="stat"><span class="num">35%</span><span class="lbl">Contacted to quote</span></div>
-        <div class="stat"><span class="num">13%</span><span class="lbl">Quote to bind</span></div>
-        <div class="stat"><span class="num">3</span><span class="lbl">Policies bound</span></div>
-      </div>
-      <span class="open">Open report <span>&rarr;</span></span>
-    </a>
-
-    <a class="card" href="/reports/action-plan">
-      <span class="tag">Action Plan</span>
-      <h2>Action Plan</h2>
-      <span class="sub">Objectives, Home Clicks campaign, and budget · Updated Nov 23, 2026</span>
-      <div class="stats">
-        <div class="stat"><span class="num">6</span><span class="lbl">Objectives</span></div>
-        <div class="stat"><span class="num">$2,000</span><span class="lbl">Monthly ad budget</span></div>
-        <div class="stat"><span class="num">$936</span><span class="lbl">Marketplace CPA</span></div>
-        <div class="stat"><span class="num">11</span><span class="lbl">Plan items</span></div>
-      </div>
-      <span class="open">Open report <span>&rarr;</span></span>
-    </a>
-
-    <a class="card" href="/reports/deep-dive">
-      <span class="tag">Deep Dive</span>
-      <h2>Performance Breakdown</h2>
-      <span class="sub">Property type, property age, county, and source · Last 60 days to Nov 20, 2026</span>
-      <div class="stats">
-        <div class="stat"><span class="num">92%</span><span class="lbl">Leads from single family homes</span></div>
-        <div class="stat"><span class="num">2 of 3</span><span class="lbl">Policies from St. Clair &amp; Madison</span></div>
-      </div>
-      <span class="open">Open report <span>&rarr;</span></span>
-    </a>
-
-    <a class="card" href="/reports/inbound-calls">
-      <span class="tag">Inbound Calls</span>
-      <h2>Inbound Call Report</h2>
-      <span class="sub">Answer rate scenarios · Last 180 days to Nov 14, 2026</span>
-      <div class="stats">
-        <div class="stat"><span class="num">35</span><span class="lbl">Inbound calls</span></div>
-        <div class="stat"><span class="num">51%</span><span class="lbl">Answer rate</span></div>
-        <div class="stat"><span class="num">14</span><span class="lbl">Quotes</span></div>
-        <div class="stat"><span class="num">4</span><span class="lbl">Policies bound</span></div>
-      </div>
-      <span class="open">Open report <span>&rarr;</span></span>
-    </a>
-  </section>
-
-  <div class="sec" id="sales-data-review">Sales Data Review<span>Lead and quote data received Nov 23, 2026</span></div>
-  <section class="grid" aria-label="Sales data review">
-    <a class="card feature" href="/reports/sales-close-rate">
-      <span class="tag">Sales Data · 1 of 6</span>
-      <h2>Close Rate by Month</h2>
-      <span class="sub">All quotes, all products · Nov 2024 to Nov 19, 2026</span>
-      <div class="stats">
-        <div class="stat"><span class="num">25.9%</span><span class="lbl">June 2026 close rate</span></div>
-        <div class="stat"><span class="num">13.9%</span><span class="lbl">September 2026 close rate</span></div>
-        <div class="stat"><span class="num">36.0%</span><span class="lbl">Homeowners, June 2026</span></div>
-        <div class="stat"><span class="num">12.0%</span><span class="lbl">Homeowners, September 2026</span></div>
-      </div>
-      <span class="open">Open report <span>&rarr;</span></span>
-    </a>
-
-    <a class="card" href="/reports/sales-benchmark">
-      <span class="tag">Sales Data · 2 of 6</span>
-      <h2>GOAL Benchmark Period</h2>
-      <span class="sub">GOAL home leads · Aug 5 to Sep 3, 2026</span>
-      <div class="stats">
-        <div class="stat"><span class="num">29</span><span class="lbl">Quotes in 30 days</span></div>
-        <div class="stat"><span class="num">29%</span><span class="lbl">Quote rate</span></div>
-        <div class="stat"><span class="num">55%</span><span class="lbl">Contact rate</span></div>
-        <div class="stat"><span class="num">4</span><span class="lbl">Policies sold</span></div>
-      </div>
-      <span class="open">Open report <span>&rarr;</span></span>
-    </a>
-
-    <a class="card" href="/reports/sales-contact-rate">
-      <span class="tag">Sales Data · 3 of 6</span>
-      <h2>Contact Rate by Month</h2>
-      <span class="sub">Home web leads, all sources · May 1 to Nov 20, 2026</span>
-      <div class="stats">
-        <div class="stat"><span class="num">47.1%</span><span class="lbl">August contact rate</span></div>
-        <div class="stat"><span class="num">26.3%</span><span class="lbl">October contact rate</span></div>
-        <div class="stat"><span class="num">12.7%</span><span class="lbl">Quote rate, Apr 1 to Nov 20</span></div>
-        <div class="stat"><span class="num">90</span><span class="lbl">Policies sold, Apr 1 to Nov 20</span></div>
-      </div>
-      <span class="open">Open report <span>&rarr;</span></span>
-    </a>
-
-    <a class="card" href="/reports/sales-zip-codes">
-      <span class="tag">Sales Data · 4 of 6</span>
-      <h2>ZIP Code Results</h2>
-      <span class="sub">Home web leads, all sources · Apr 1 to Nov 20, 2026</span>
-      <div class="stats">
-        <div class="stat"><span class="num">63 of 422</span><span class="lbl">ZIP codes with a policy</span></div>
-        <div class="stat"><span class="num">37</span><span class="lbl">ZIP codes with 20+ leads and no policy</span></div>
-      </div>
-      <span class="open">Open report <span>&rarr;</span></span>
-    </a>
-
-    <a class="card" href="/reports/sales-cook-county">
-      <span class="tag">Sales Data · 5 of 6</span>
-      <h2>Cook County and County Results</h2>
-      <span class="sub">Lead to policy · Apr 1 to Nov 20, 2026</span>
-      <div class="stats">
-        <div class="stat"><span class="num">1.1%</span><span class="lbl">GOAL home leads, Cook County</span></div>
-        <div class="stat"><span class="num">2.7%</span><span class="lbl">GOAL home leads, outside Cook County</span></div>
-        <div class="stat"><span class="num">2.3%</span><span class="lbl">All home web leads, Cook County</span></div>
-        <div class="stat"><span class="num">1.9%</span><span class="lbl">All home web leads, outside Cook County</span></div>
-      </div>
-      <span class="open">Open report <span>&rarr;</span></span>
-    </a>
-
-    <a class="card" href="/reports/sales-geography">
-      <span class="tag">Sales Data · 6 of 6</span>
-      <h2>Geographic Review</h2>
-      <span class="sub">County and ZIP code maps · Apr 1 to Nov 20, 2026</span>
-      <div class="stats">
-        <div class="stat"><span class="num">3.5%</span><span class="lbl">Lead to policy, Metro East</span></div>
-        <div class="stat"><span class="num">0.8%</span><span class="lbl">Lead to policy, collar counties</span></div>
-        <div class="stat"><span class="num">37</span><span class="lbl">ZIP codes outside Cook County with a policy</span></div>
-        <div class="stat"><span class="num">52</span><span class="lbl">Policies on 1,005 leads in those ZIP codes</span></div>
-      </div>
-      <span class="open">Open report <span>&rarr;</span></span>
+    <a class="card cat" href="/sales-data">
+      <span class="tag">Sales Data Review</span>
+      <h2>Sales Data Review</h2>
+      <span class="sub">Lead and quote data received Nov 23, 2026 · Apr 1 to Nov 20, 2026</span>
+      <span class="count">6 reports</span>
+      <span class="open">Open reports <span>&rarr;</span></span>
     </a>
   </section>
 
