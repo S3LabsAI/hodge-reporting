@@ -20,12 +20,5 @@
         }
       ]
     }
-  ],
-  "redirects": [
-    {
-      "source": "/reports/action-plan",
-      "destination": "/#action-plan",
-      "permanent": false
-    }
   ]
 }
