@@ -108,6 +108,44 @@ footer{margin-top:48px;font-size:13px;color:var(--ink-muted);}
 .cat .open{margin-top:22px;}
 .wrap > header + .sec{margin-top:40px;}
 @media print{.backhome{display:none;}}
+
+/* action plan */
+.ap{margin-top:64px;scroll-margin-top:24px;}
+.ap-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;padding-bottom:14px;border-bottom:1px solid var(--border-subtle);}
+.ap-head h2{font-size:26px;font-weight:700;color:var(--ink);}
+.ap-head .when{font-size:15px;color:var(--ink-muted);}
+.ap-head .when b{color:var(--brand-text);font-weight:600;}
+.ap h3{font-family:'Sora',system-ui,sans-serif;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-muted);margin:36px 0 14px;}
+.camps{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+.camp{background:var(--surface);border:1px solid var(--border-subtle);border-radius:16px;padding:22px 24px;box-shadow:var(--shadow-card);}
+.camp .st{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-text);background:var(--brand-tint);border:1px solid var(--brand-border);border-radius:9999px;padding:3px 10px;}
+.camp h4{font-family:'Sora',system-ui,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:12px 0 10px;}
+.camp dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:15px;}
+.camp dt{color:var(--ink-muted);}
+.camp dd{color:var(--ink-soft);}
+.camp .note{margin-top:14px;padding-top:12px;border-top:1px solid var(--border-subtle);font-size:14px;color:var(--ink-muted);}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+.kpi{background:var(--surface);border:1px solid var(--border-subtle);border-radius:14px;padding:16px 18px;}
+.kpi .num{display:block;font-size:26px;font-weight:700;color:var(--brand-text);font-variant-numeric:tabular-nums;}
+.kpi .lbl{display:block;font-size:14px;color:var(--ink-soft);margin-top:2px;}
+.kpi .vs{display:block;font-size:13px;color:var(--ink-muted);margin-top:4px;}
+.ap .src{font-size:13px;color:var(--ink-muted);margin-top:10px;}
+.steps{list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:10px;}
+.steps li{counter-increment:s;display:grid;grid-template-columns:32px 1fr auto;gap:4px 14px;align-items:start;background:var(--surface);border:1px solid var(--border-subtle);border-radius:12px;padding:14px 18px;font-size:15px;}
+.steps li::before{content:counter(s);font-family:'Sora',system-ui,sans-serif;font-weight:700;font-size:14px;color:#fff;background:var(--brand);border-radius:9999px;width:26px;height:26px;display:flex;align-items:center;justify-content:center;}
+.steps b{color:var(--ink);font-weight:600;}
+.steps .who{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-muted);border:1px solid var(--border-subtle);border-radius:9999px;padding:2px 9px;white-space:nowrap;}
+.steps .who.goal{color:var(--brand-text);border-color:var(--brand-border);background:var(--brand-tint);}
+.bench{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;background:var(--surface);border:1px solid var(--border-subtle);border-radius:12px;padding:14px 18px;}
+.bench b{font-family:'Sora',system-ui,sans-serif;color:var(--ink);font-size:18px;margin-right:6px;}
+.supp{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.supp a{display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;background:var(--surface);border:1px solid var(--border-subtle);border-radius:12px;padding:14px 18px;color:var(--ink);font-weight:600;font-size:15px;transition:border-color .15s;}
+.supp a small{display:block;font-weight:400;font-size:13px;color:var(--ink-muted);margin-top:2px;}
+.supp a:hover{border-color:var(--brand-border);}
+.supp a:focus-visible{outline:2px solid var(--brand-text);outline-offset:2px;}
+.supp a .arr{color:var(--brand-text);}
+@media (max-width:900px){ .kpis{grid-template-columns:repeat(2,1fr);} }
+@media (max-width:620px){ .camps,.supp{grid-template-columns:1fr;} .steps li{grid-template-columns:28px 1fr;} .steps .who{grid-column:2;justify-self:start;} }
 </style>
 </head>
 <body>
@@ -120,7 +158,7 @@ footer{margin-top:48px;font-size:13px;color:var(--ink-muted);}
     <h1>Hodge Insurance</h1>
     <div class="meta">
       <span>Prepared for <b>Aaron Hodge</b></span>
-      <span>Illinois</span>
+      <span>Illinois &amp; Missouri</span>
     </div>
   </header>
 
@@ -128,8 +166,8 @@ footer{margin-top:48px;font-size:13px;color:var(--ink-muted);}
     <a class="card cat" href="/campaign-reports">
       <span class="tag">GOAL Campaign Reports</span>
       <h2>GOAL Campaign Reports</h2>
-      <span class="sub">Home Marketplace performance, quote and bind, action plan, and inbound calls</span>
-      <span class="count">5 reports · Updated Nov 23, 2026</span>
+      <span class="sub">Home Marketplace performance, quote and bind, deep dive, and inbound calls</span>
+      <span class="count">4 reports · Updated Nov 23, 2026</span>
       <span class="open">Open reports <span>&rarr;</span></span>
     </a>
 
@@ -140,6 +178,72 @@ footer{margin-top:48px;font-size:13px;color:var(--ink-muted);}
       <span class="count">6 reports · Updated Dec 3, 2026</span>
       <span class="open">Open reports <span>&rarr;</span></span>
     </a>
+  </section>
+
+  <section class="ap" id="action-plan" aria-labelledby="ap-title">
+    <div class="ap-head">
+      <h2 id="ap-title">Action Plan</h2>
+      <span class="when">Home clicks · Illinois &amp; Missouri · Go live <b>Monday, Dec 7, 2026</b></span>
+    </div>
+
+    <h3>Campaigns</h3>
+    <div class="camps">
+      <div class="camp">
+        <span class="st">Restart</span>
+        <h4>Home Illinois Clicks</h4>
+        <dl>
+          <dt>ZIP codes</dt><dd>208 from the agency&rsquo;s target list</dd>
+          <dt>Excluded</dt><dd>City of Chicago</dd>
+          <dt>Homes</dt><dd>Single family only</dd>
+          <dt>Schedule</dt><dd>Monday to Friday</dd>
+        </dl>
+        <p class="note">GOAL home leads in these ZIP codes: 8 policies on 215 leads (3.7%). All other Illinois ZIP codes: 8 on 585 (1.4%). Apr 1 to Nov 20, 2026.</p>
+      </div>
+      <div class="camp">
+        <span class="st">Restart</span>
+        <h4>Home Missouri Clicks</h4>
+        <dl>
+          <dt>ZIP codes</dt><dd>63390 (Wright City) from the target list, plus Missouri ZIP codes confirmed before launch</dd>
+          <dt>Homes</dt><dd>Single family only</dd>
+          <dt>Schedule</dt><dd>Monday to Friday</dd>
+        </dl>
+        <p class="note">Last active period, GOAL home leads in Missouri: 266 leads, 12 quotes, 4 policies. Dec 30, 2024 to Aug 27, 2025.</p>
+      </div>
+    </div>
+
+    <h3>Target ZIP List</h3>
+    <div class="kpis">
+      <div class="kpi"><span class="num">209</span><span class="lbl">ZIP codes</span><span class="vs">208 Illinois · 1 Missouri</span></div>
+      <div class="kpi"><span class="num">48%</span><span class="lbl">of home policies</span><span class="vs">43 of 90, on 26% of leads</span></div>
+      <div class="kpi"><span class="num">3.9%</span><span class="lbl">Lead to policy</span><span class="vs">1.5% in all other ZIP codes</span></div>
+      <div class="kpi"><span class="num">17.0%</span><span class="lbl">Quote rate</span><span class="vs">11.2% in all other ZIP codes</span></div>
+    </div>
+    <p class="src">Illinois home web leads, all sources, Apr 1 to Nov 20, 2026. 113 of the 209 ZIP codes received leads in this period.</p>
+
+    <h3>Steps</h3>
+    <ol class="steps">
+      <li><span><b>Load the 209 ZIP codes</b> into the Illinois and Missouri Home clicks campaigns.</span><span class="who goal">GOAL</span></li>
+      <li><span><b>Confirm the Missouri ZIP codes</b> to add to 63390.</span><span class="who">Agency</span></li>
+      <li><span><b>Restart both campaigns</b> Monday, Dec 7, Monday to Friday, within the $2,000 monthly ad budget.</span><span class="who goal">GOAL</span></li>
+      <li><span><b>Answer inbound calls live</b> during campaign hours.</span><span class="who">Agency</span></li>
+      <li><span><b>Follow up on every quote</b> on Day 0 to 1, 3, 7 and 14.</span><span class="who">Agency</span></li>
+      <li><span><b>Send dispositions weekly</b> so results by ZIP code stay current.</span><span class="who">Agency</span></li>
+      <li><span><b>Review results after two weeks</b> against the benchmark below, and adjust the ZIP list.</span><span class="who goal">GOAL</span></li>
+    </ol>
+
+    <h3>Benchmark</h3>
+    <div class="bench">
+      <span><b>29</b>quotes in 30 days</span>
+      <span><b>29%</b>quote rate</span>
+      <span><b>55%</b>contact rate</span>
+    </div>
+    <p class="src">GOAL home leads, Aug 5 to Sep 3, 2026: the highest 30-day quote rate from Apr 1 to Nov 20, 2026.</p>
+
+    <h3>Supporting Reports</h3>
+    <div class="supp">
+      <a href="/reports/vendor-comparison"><span>Lead Vendor Comparison<small>Vendors with 300+ leads</small></span><span class="arr" aria-hidden="true">&rarr;</span></a>
+      <a href="/reports/vendor-comparison-excluding-everquote"><span>Lead Vendor Comparison, Excluding EverQuote<small>Vendors with 100+ leads</small></span><span class="arr" aria-hidden="true">&rarr;</span></a>
+    </div>
   </section>
 
   <footer>GOAL Performance Marketing · All conversion metrics calculated based on Leads, not Clicks.</footer>
